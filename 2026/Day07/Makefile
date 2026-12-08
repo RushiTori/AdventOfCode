@@ -50,7 +50,7 @@ endif
 HDS_PATHS:=$(addprefix -I,$(HDS_PATHS))
 LIB_PATHS:=$(addprefix -L,$(LIB_PATHS))
 
-LIB_FLAGS:=-lLuLib
+LIB_FLAGS:=-lz3
 ifdef OS
 #Placeholder
 else ifeq ($(shell uname), Linux)
